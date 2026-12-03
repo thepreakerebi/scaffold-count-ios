@@ -19,7 +19,7 @@ struct MarkView: View {
                 Spacer()
             }
 
-            Text("Drag the corners to the edges of the plank ends. Leave other stacks outside.")
+            Text("Put the corners on the plank ends only. Leave the top, the sides and other stacks outside.")
                 .font(.footnote)
                 .foregroundStyle(Palette.muted)
                 .multilineTextAlignment(.center)
